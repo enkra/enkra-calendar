@@ -169,7 +169,7 @@ Widget __copyright(BuildContext context) {
               style: const TextStyle(fontWeight: FontWeight.w400),
             ),
             const Text(
-              "Copyright @ Enkra Apps 2022",
+              "Copyright @ enkra.io 2022",
               style: TextStyle(fontWeight: FontWeight.w400),
             ),
           ],
